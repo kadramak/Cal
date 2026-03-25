@@ -1,0 +1,13 @@
+{
+  "name": "calculator-website",
+  "version": "1.0.0",
+  "description": "All types of calculator website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2"
+  }
+}
